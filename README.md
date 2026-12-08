@@ -9,3 +9,6 @@ I was doing some research on the twin prime conjecture out of interest, when I c
 - Mathematicians have only proven that this wave cancellation stays controlled up to a strict limit (theta = 0.5). This code simulates prime errors past that limit (theta > 0.5) and uses machine learning to test if the pattern stays smooth—which, if true, would unlock huge progress toward proving the Twin Prime Conjecture.
 
 ![Results](elliott_halberstam_ml_results.png)
+![Abundance](prime_image.jpeg)
+
+
